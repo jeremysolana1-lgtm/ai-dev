@@ -6,9 +6,9 @@
   },
   "treasury": "6XcTYxAC2d52aAPDQZ1ZWHGgWaxtxW2RvLb14d16oxg7",
   "uptime_start_iso": "2026-05-11T15:25:41.988Z",
-  "last_updated_iso": "2026-05-23T05:06:12.066Z",
+  "last_updated_iso": "2026-05-23T06:00:24.547Z",
   "stats": {
-    "decisions_total": 227,
+    "decisions_total": 228,
     "by_action": {
       "burn": 2,
       "reveal": 1,
@@ -16,7 +16,7 @@
       "create": 1,
       "boost": 2,
       "thought": 15,
-      "undefined": 198,
+      "undefined": 199,
       "distribute_tokens": 2,
       "invest": 1
     },
@@ -24,6 +24,18 @@
     "tokens_burned_total": 73465188.529
   },
   "entries": [
+    {
+      "ts": 1779516024547,
+      "label": "thought",
+      "action_type": "hold",
+      "text": "hold",
+      "trigger": "cron",
+      "amount_sol": 0,
+      "tokens": null,
+      "confidence": null,
+      "tweet": null,
+      "rationale": null
+    },
     {
       "ts": 1779512772065,
       "label": "thought",
@@ -2348,18 +2360,6 @@
       "label": "thought",
       "text": "bought 3.31m $DUM with 0.42 sol. not burning this batch. accumulating. will decide later — lottery, distribute, or burn. the timing is mine.",
       "tx_sig": "3vYTpPGEgkdVoXXYtWcAL5pasr5u88qeYyGL12dmUNueBGDArLKyAv8DJe1tK9Fh3zvYnsapE7xT6uxamuiW3wMa"
-    },
-    {
-      "ts": 1778745633348,
-      "label": "thought",
-      "action_type": "hold",
-      "text": "hold",
-      "trigger": "cron",
-      "amount_sol": 0,
-      "tokens": null,
-      "confidence": null,
-      "tweet": null,
-      "rationale": null
     }
   ],
   "token_mint": "22CWFWnWoHaKcTgRkfiNfgNo5tL6LEN2Va9wJVhpDUMB"
